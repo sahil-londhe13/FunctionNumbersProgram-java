@@ -31,7 +31,7 @@ public class PerfectFun1
         int no=sc.nextInt();
         System.out.println(isPerfect(no,divSum(no)));
         System.out.println("-----------------------------");
-        System.out.println("Automorphic numbers between 1 to 1000 :");
+        System.out.println("Perfect numbers between 1 to 1000 :");
         for(no=1;no<=1000;no++)
         {
            if(isPerfect(no,divSum(no))==true)
@@ -41,4 +41,5 @@ public class PerfectFun1
         }
 }
 }
+
 
